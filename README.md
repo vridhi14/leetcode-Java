@@ -178,6 +178,7 @@
 | [0223-rectangle-area](https://github.com/vridhi14/leetcode-Java/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/vridhi14/leetcode-Java/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/vridhi14/leetcode-Java/tree/master/0241-different-ways-to-add-parentheses) |
+| [0258-add-digits](https://github.com/vridhi14/leetcode-Java/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/vridhi14/leetcode-Java/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/vridhi14/leetcode-Java/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/vridhi14/leetcode-Java/tree/master/0268-missing-number) |
@@ -718,6 +719,7 @@
 | [0054-spiral-matrix](https://github.com/vridhi14/leetcode-Java/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/vridhi14/leetcode-Java/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/vridhi14/leetcode-Java/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/vridhi14/leetcode-Java/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/vridhi14/leetcode-Java/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/vridhi14/leetcode-Java/tree/master/0415-add-strings) |
 | [0946-validate-stack-sequences](https://github.com/vridhi14/leetcode-Java/tree/master/0946-validate-stack-sequences) |
@@ -872,6 +874,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vridhi14/leetcode-Java/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/vridhi14/leetcode-Java/tree/master/0258-add-digits) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/vridhi14/leetcode-Java/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## String
 |  |
