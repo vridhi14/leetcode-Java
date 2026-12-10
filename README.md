@@ -767,6 +767,7 @@
 | [0778-swim-in-rising-water](https://github.com/vridhi14/leetcode-Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vridhi14/leetcode-Java/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/vridhi14/leetcode-Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vridhi14/leetcode-Java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/vridhi14/leetcode-Java/tree/master/1020-number-of-enclaves) |
@@ -1195,6 +1196,7 @@
 | [0802-find-eventual-safe-states](https://github.com/vridhi14/leetcode-Java/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/vridhi14/leetcode-Java/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0965-univalued-binary-tree](https://github.com/vridhi14/leetcode-Java/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/vridhi14/leetcode-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/vridhi14/leetcode-Java/tree/master/1020-number-of-enclaves) |
@@ -1309,6 +1311,7 @@
 | [0802-find-eventual-safe-states](https://github.com/vridhi14/leetcode-Java/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
 | [0841-keys-and-rooms](https://github.com/vridhi14/leetcode-Java/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/vridhi14/leetcode-Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0965-univalued-binary-tree](https://github.com/vridhi14/leetcode-Java/tree/master/0965-univalued-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/vridhi14/leetcode-Java/tree/master/1020-number-of-enclaves) |
@@ -1434,6 +1437,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/vridhi14/leetcode-Java/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/vridhi14/leetcode-Java/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/vridhi14/leetcode-Java/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/vridhi14/leetcode-Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vridhi14/leetcode-Java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/vridhi14/leetcode-Java/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -1631,4 +1635,12 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/vridhi14/leetcode-Java/tree/master/0797-all-paths-from-source-to-target) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
