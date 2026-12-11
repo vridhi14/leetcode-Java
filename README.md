@@ -73,6 +73,7 @@
 | [0647-palindromic-substrings](https://github.com/vridhi14/leetcode-Java/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/vridhi14/leetcode-Java/tree/master/0658-find-k-closest-elements) |
 | [0763-partition-labels](https://github.com/vridhi14/leetcode-Java/tree/master/0763-partition-labels) |
+| [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/vridhi14/leetcode-Java/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/vridhi14/leetcode-Java/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/vridhi14/leetcode-Java/tree/master/0969-pancake-sorting) |
@@ -390,6 +391,7 @@
 | [0810-chalkboard-xor-game](https://github.com/vridhi14/leetcode-Java/tree/master/0810-chalkboard-xor-game) |
 | [0817-linked-list-components](https://github.com/vridhi14/leetcode-Java/tree/master/0817-linked-list-components) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
 | [0846-hand-of-straights](https://github.com/vridhi14/leetcode-Java/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/vridhi14/leetcode-Java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/vridhi14/leetcode-Java/tree/master/0875-koko-eating-bananas) |
@@ -545,6 +547,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/vridhi14/leetcode-Java/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0645-set-mismatch](https://github.com/vridhi14/leetcode-Java/tree/master/0645-set-mismatch) |
 | [0810-chalkboard-xor-game](https://github.com/vridhi14/leetcode-Java/tree/master/0810-chalkboard-xor-game) |
+| [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/vridhi14/leetcode-Java/tree/master/1386-cinema-seat-allocation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/vridhi14/leetcode-Java/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/vridhi14/leetcode-Java/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -750,6 +753,7 @@
 | [0258-add-digits](https://github.com/vridhi14/leetcode-Java/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/vridhi14/leetcode-Java/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/vridhi14/leetcode-Java/tree/master/0415-add-strings) |
+| [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
 | [0946-validate-stack-sequences](https://github.com/vridhi14/leetcode-Java/tree/master/0946-validate-stack-sequences) |
 | [1260-shift-2d-grid](https://github.com/vridhi14/leetcode-Java/tree/master/1260-shift-2d-grid) |
 | [1441-build-an-array-with-stack-operations](https://github.com/vridhi14/leetcode-Java/tree/master/1441-build-an-array-with-stack-operations) |
@@ -806,6 +810,7 @@
 | [0733-flood-fill](https://github.com/vridhi14/leetcode-Java/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/vridhi14/leetcode-Java/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
 | [0994-rotting-oranges](https://github.com/vridhi14/leetcode-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/vridhi14/leetcode-Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/vridhi14/leetcode-Java/tree/master/1091-shortest-path-in-binary-matrix) |
