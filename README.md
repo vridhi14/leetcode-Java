@@ -358,6 +358,7 @@
 | [0493-reverse-pairs](https://github.com/vridhi14/leetcode-Java/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/vridhi14/leetcode-Java/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/vridhi14/leetcode-Java/tree/master/0496-next-greater-element-i) |
+| [0502-ipo](https://github.com/vridhi14/leetcode-Java/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/vridhi14/leetcode-Java/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/vridhi14/leetcode-Java/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/vridhi14/leetcode-Java/tree/master/0525-contiguous-array) |
@@ -592,6 +593,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/vridhi14/leetcode-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/vridhi14/leetcode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/vridhi14/leetcode-Java/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/vridhi14/leetcode-Java/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/vridhi14/leetcode-Java/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/vridhi14/leetcode-Java/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/vridhi14/leetcode-Java/tree/master/0594-longest-harmonious-subsequence) |
@@ -885,6 +887,7 @@
 | [0435-non-overlapping-intervals](https://github.com/vridhi14/leetcode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/vridhi14/leetcode-Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/vridhi14/leetcode-Java/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/vridhi14/leetcode-Java/tree/master/0502-ipo) |
 | [0561-array-partition](https://github.com/vridhi14/leetcode-Java/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/vridhi14/leetcode-Java/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/vridhi14/leetcode-Java/tree/master/0621-task-scheduler) |
@@ -1076,6 +1079,7 @@
 | [0347-top-k-frequent-elements](https://github.com/vridhi14/leetcode-Java/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vridhi14/leetcode-Java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/vridhi14/leetcode-Java/tree/master/0451-sort-characters-by-frequency) |
+| [0502-ipo](https://github.com/vridhi14/leetcode-Java/tree/master/0502-ipo) |
 | [0506-relative-ranks](https://github.com/vridhi14/leetcode-Java/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/vridhi14/leetcode-Java/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/vridhi14/leetcode-Java/tree/master/0658-find-k-closest-elements) |
