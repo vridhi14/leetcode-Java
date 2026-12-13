@@ -139,6 +139,7 @@
 | [0706-design-hashmap](https://github.com/vridhi14/leetcode-Java/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/vridhi14/leetcode-Java/tree/master/0763-partition-labels) |
 | [0817-linked-list-components](https://github.com/vridhi14/leetcode-Java/tree/master/0817-linked-list-components) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0846-hand-of-straights](https://github.com/vridhi14/leetcode-Java/tree/master/0846-hand-of-straights) |
 | [0895-maximum-frequency-stack](https://github.com/vridhi14/leetcode-Java/tree/master/0895-maximum-frequency-stack) |
 | [0930-binary-subarrays-with-sum](https://github.com/vridhi14/leetcode-Java/tree/master/0930-binary-subarrays-with-sum) |
@@ -396,6 +397,7 @@
 | [0817-linked-list-components](https://github.com/vridhi14/leetcode-Java/tree/master/0817-linked-list-components) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/vridhi14/leetcode-Java/tree/master/0832-flipping-an-image) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0846-hand-of-straights](https://github.com/vridhi14/leetcode-Java/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/vridhi14/leetcode-Java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/vridhi14/leetcode-Java/tree/master/0875-koko-eating-bananas) |
@@ -784,6 +786,7 @@
 | [0778-swim-in-rising-water](https://github.com/vridhi14/leetcode-Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/vridhi14/leetcode-Java/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/vridhi14/leetcode-Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vridhi14/leetcode-Java/tree/master/0990-satisfiability-of-equality-equations) |
@@ -993,6 +996,7 @@
 | [0686-repeated-string-match](https://github.com/vridhi14/leetcode-Java/tree/master/0686-repeated-string-match) |
 | [0763-partition-labels](https://github.com/vridhi14/leetcode-Java/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/vridhi14/leetcode-Java/tree/master/0796-rotate-string) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vridhi14/leetcode-Java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0990-satisfiability-of-equality-equations](https://github.com/vridhi14/leetcode-Java/tree/master/0990-satisfiability-of-equality-equations) |
 | [1021-remove-outermost-parentheses](https://github.com/vridhi14/leetcode-Java/tree/master/1021-remove-outermost-parentheses) |
@@ -1220,6 +1224,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/vridhi14/leetcode-Java/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/vridhi14/leetcode-Java/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/vridhi14/leetcode-Java/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0965-univalued-binary-tree](https://github.com/vridhi14/leetcode-Java/tree/master/0965-univalued-binary-tree) |
@@ -1335,6 +1340,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/vridhi14/leetcode-Java/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/vridhi14/leetcode-Java/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/vridhi14/leetcode-Java/tree/master/0827-making-a-large-island) |
+| [0839-similar-string-groups](https://github.com/vridhi14/leetcode-Java/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/vridhi14/leetcode-Java/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/vridhi14/leetcode-Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
