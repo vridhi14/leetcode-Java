@@ -1,0 +1,29 @@
+class Solution {
+    public int findKthNumber(int m, int n, int k) {
+
+        // Search space
+        int low = 1;
+        int high = m * n;
+
+        while(low < high){
+
+            int mid = low + (high - low) / 2;
+
+            int count = 0;
+
+            // Count elements <= mid
+            for(int i = 1; i <= m; i++){
+                count += Math.min(mid / i, n);
+            }
+
+            if(count >= k){
+                high = mid;
+            }
+            else{
+                low = mid + 1;
+            }
+        }
+
+        return low;
+    }
+}
