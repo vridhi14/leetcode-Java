@@ -1614,6 +1614,7 @@
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/vridhi14/leetcode-Java/tree/master/0037-sudoku-solver) |
 | [0052-n-queens-ii](https://github.com/vridhi14/leetcode-Java/tree/master/0052-n-queens-ii) |
 ## Brainteaser
 |  |
@@ -1682,4 +1683,8 @@
 |  |
 | ------- |
 | [0886-possible-bipartition](https://github.com/vridhi14/leetcode-Java/tree/master/0886-possible-bipartition) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/vridhi14/leetcode-Java/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
