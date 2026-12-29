@@ -996,6 +996,7 @@
 | [0415-add-strings](https://github.com/vridhi14/leetcode-Java/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/vridhi14/leetcode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/vridhi14/leetcode-Java/tree/master/0451-sort-characters-by-frequency) |
+| [0459-repeated-substring-pattern](https://github.com/vridhi14/leetcode-Java/tree/master/0459-repeated-substring-pattern) |
 | [0516-longest-palindromic-subsequence](https://github.com/vridhi14/leetcode-Java/tree/master/0516-longest-palindromic-subsequence) |
 | [0551-student-attendance-record-i](https://github.com/vridhi14/leetcode-Java/tree/master/0551-student-attendance-record-i) |
 | [0583-delete-operation-for-two-strings](https://github.com/vridhi14/leetcode-Java/tree/master/0583-delete-operation-for-two-strings) |
@@ -1080,6 +1081,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vridhi14/leetcode-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/vridhi14/leetcode-Java/tree/master/0214-shortest-palindrome) |
+| [0459-repeated-substring-pattern](https://github.com/vridhi14/leetcode-Java/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/vridhi14/leetcode-Java/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/vridhi14/leetcode-Java/tree/master/0796-rotate-string) |
 | [1392-longest-happy-prefix](https://github.com/vridhi14/leetcode-Java/tree/master/1392-longest-happy-prefix) |
@@ -1689,4 +1691,12 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/vridhi14/leetcode-Java/tree/master/0037-sudoku-solver) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/vridhi14/leetcode-Java/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/vridhi14/leetcode-Java/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
