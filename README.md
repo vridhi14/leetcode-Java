@@ -202,6 +202,7 @@
 | [0319-bulb-switcher](https://github.com/vridhi14/leetcode-Java/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/vridhi14/leetcode-Java/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/vridhi14/leetcode-Java/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/vridhi14/leetcode-Java/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/vridhi14/leetcode-Java/tree/master/0371-sum-of-two-integers) |
 | [0382-linked-list-random-node](https://github.com/vridhi14/leetcode-Java/tree/master/0382-linked-list-random-node) |
 | [0391-perfect-rectangle](https://github.com/vridhi14/leetcode-Java/tree/master/0391-perfect-rectangle) |
@@ -513,6 +514,7 @@
 | [0287-find-the-duplicate-number](https://github.com/vridhi14/leetcode-Java/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/vridhi14/leetcode-Java/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/vridhi14/leetcode-Java/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/vridhi14/leetcode-Java/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vridhi14/leetcode-Java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/vridhi14/leetcode-Java/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/vridhi14/leetcode-Java/tree/master/0493-reverse-pairs) |
